@@ -18,10 +18,6 @@
     enableCompletion = true;
     autosuggestion.enable = true;
     syntaxHighlighting.enable = true;
-		initContent = ''
-			export OLLAMA_API_BASE="http://127.0.0.1:11434"
-			export PATH="$HOME/.npm-global/bin:$PATH"
-		'';
   };
 
 	programs.fzf = {
@@ -78,8 +74,6 @@
 		gparted
 		vlc
 		gnome-network-displays
-		aider-chat
-		ollama
 		qbittorrent
 		proton-vpn
 		proton-pass
@@ -128,12 +122,6 @@
         then ./niri/config-laptop.kdl
         else ./niri/config-desktop.kdl
       );
-
-	# Prevent Desktop, Documents, and Downloads folders from being created.
-	xdg.userDirs = {
-		enable = true;
-		createDirectories = false;
-	};
 
 	# Set location for wallpaper.
 	xdg.configFile."wallpaper/DiscoWallpaper.png".source = ./wallpaper/DiscoWallpaper.png;
