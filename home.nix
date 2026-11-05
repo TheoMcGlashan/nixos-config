@@ -56,6 +56,7 @@
 	};
 	
 	home.packages = with pkgs; [
+		acpi
 		antigravity-cli
 		brave
 		kdePackages.okular
