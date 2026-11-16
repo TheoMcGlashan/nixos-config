@@ -108,7 +108,7 @@ return {
 		t({
 			"}",
 			"\\author{Trinity-Pawling}",
-			"\\date{2026-2027}",
+			"\\date{2026--2027}",
 			"\\begin{document}",
 			"\\maketitle",
 			"",
@@ -141,19 +141,25 @@ return {
 		t({
 			"}",
 			"\\author{Trinity-Pawling}",
-			"\\date{2026-2027}",
+			"\\date{2026--2027}",
 			"\\begin{document}",
 			"\\maketitle",
-			"\\onehalfspace",
 			"",
-			"\\textbf{Name:} \\underline{\\hspace{8em}}",
+			"\\textbf{Name:} \\underline{\\hspace{20em}}",
 			"",
 			"\\textbf{Note:} Whenever possible, \\textbf{show your work.} A four-function calculator is permitted. Each question is worth ", 
 		}), i(2),
 		t(" points, for a total of "), i(3),
-		t(" points."),
-		t(""), i(4), t(""),
-		t("\\end{document}"),
+		t({
+			" points.",
+			"",
+			"\\newpage",
+		}),
+		i(4),
+		t({
+		  "",
+			"\\end{document}",
+		}),
 	}),
 	-- ======================================================
 	-- ENVIRONMENTS AND SECTIONS
@@ -405,6 +411,10 @@ return {
 	s({ trig = "frc", snippetType = "autosnippet",
 		wordTrig = false },
 		{ t("\\frac{"), i(1), t("}{"), i(2), t("}"), }, math ),
+
+	s({ trig = "tfr", snippetType = "autosnippet",
+		wordTrig = false },
+		{ t("\\tfrac{"), i(1), t("}{"), i(2), t("}"), }, math ),
 
 	s( {trig = "itg", snippetType = "autosnippet",
 		wordTrig = false },
